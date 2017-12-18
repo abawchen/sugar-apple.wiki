@@ -1,7 +1,8 @@
 - [To run the server as a daemon run:](http://luigi.readthedocs.io/en/stable/central_scheduler.html)
   ```shell
-  luigid --background
+  LUIGI_CONFIG_PATH={LUIGI_CONFIG_PATH} luigid --background
   ```
+  For better understanding of `LUIGI_CONFIG_PATH`, you can refer [Luigi configuration](http://luigi.readthedocs.io/en/stable/configuration.html#configuration)
 
 - Then you can monitor tasks from your browser by `http://localhost:8082` (Firefox does not work :(
 
